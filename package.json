@@ -1,0 +1,17 @@
+{
+  "name": "api-testing-suite",
+  "version": "1.0.0",
+  "description": "REST API test suite built with Playwright's APIRequestContext and TypeScript, run against the public JSONPlaceholder API.",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["api-testing", "rest", "playwright", "typescript", "qa"],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
